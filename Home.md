@@ -4,7 +4,7 @@ The goal of this repository is to provide a number of easy to use SAS macros for
 
 Below are the list of JavaScript/HTML libraries for which macros are available.
 
-- Google Charts
+- [Google Charts](https://github.com/haziris/haziris-sas/wiki/Google-Charts)
 - Datatables
 - ChartJS
 
