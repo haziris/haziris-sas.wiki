@@ -4,7 +4,7 @@ All the macros for [Google Charts](https://developers.google.com/chart) starts w
 
 The macros available for Google Charts are
 |   Macro       |   Description |
-| ------------- |:-------------:| 
+| ------------- |-------------| 
 |[`hz_gg_material_bar`](#hz_gg_material_bar)|Material Bar Chart|
 |[`hz_gg_area`](#hz_gg_area)|Area Chart|
 |[`hz_gg_bar`](#hz_gg_bar)|Bar Chart|
@@ -29,7 +29,7 @@ The macros available for Google Charts are
 This macro creates [Google Material Bar Chart](https://developers.google.com/chart/interactive/docs/gallery/barchart#creating-material-bar-charts)
 
 |Parameter|Description|
-|---:|---:|
+|---|---|
 |intable|Table containing data|
 |outfile|output HTML file name|
 |options|Table containing options for the Chart|
@@ -39,7 +39,7 @@ This macro creates [Google Material Bar Chart](https://developers.google.com/cha
 This macro creates [Google Area Chart](https://developers.google.com/chart/interactive/docs/gallery/areachart)
 
 |Parameter|Description|
-|---:|---:|
+|---|---|
 |intable|Table containing data|
 |outfile|output HTML file name|
 |options|Table containing options for the Chart|
