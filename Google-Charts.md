@@ -24,7 +24,7 @@ The macros available for Google Charts are
 |[`hz_gg_timeline`](#hz_gg_timeline)|Timeline Chart|
 |[`hz_gg_treemap`](#hz_gg_treemap)|Treemap|
 
-##hz_gg_material_bar
+## hz_gg_material_bar
 
 This macro creates [Google Material Bar Chart](https://developers.google.com/chart/interactive/docs/gallery/barchart#creating-material-bar-charts)
 
@@ -34,7 +34,7 @@ This macro creates [Google Material Bar Chart](https://developers.google.com/cha
 |outfile|output HTML file name|
 |options|Table containing options for the Chart|
 
-##hz_gg_area
+## hz_gg_area
 
 This macro creates [Google Area Chart](https://developers.google.com/chart/interactive/docs/gallery/areachart)
 
